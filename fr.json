@@ -49,5 +49,21 @@
     },
     "label": {
         "app_name": "Stockage"
+    },
+    "storages": {
+        "s3Connectors": {
+            "verifySuccess": {
+                "connectorVerified": "Connecteur vérifié et créé",
+                "description": "Tout est validé, vos connecteurs sont maintenant activés",
+                "connectorVerifiedOnly": "Connecteur vérifié",
+                "descriptionVerifiedOnly": "Tout est validé",
+                "connectorVerifiedAndUpdated": "Connecteur vérifié et mis à jour"
+            },
+            "verifyProgress": {
+                "verifyingConnector": "Vérification du connecteur",
+                "description": "Veuillez patienter pendant la vérification et la configuration du connecteur",
+                "testConnectorDescription": "Veuillez patienter pendant le test de votre connecteur"
+            }
+        }
     }
 }
